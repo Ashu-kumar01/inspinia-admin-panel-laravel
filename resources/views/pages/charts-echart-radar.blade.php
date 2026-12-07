@@ -1,0 +1,86 @@
+@extends('layouts.vertical')
+
+@section('title', 'Echart Radar Chart')
+
+@section('content')
+<div class="container-fluid">
+                    <div class="page-title-head d-flex align-items-center">
+                        <div class="flex-grow-1">
+                            <h4 class="page-main-title m-0">Radar Echart</h4>
+                        </div>
+
+                        <div class="text-end">
+                            <ol class="breadcrumb m-0 py-0">
+                                <li class="breadcrumb-item"><a href="javascript: void(0);">Inspinia</a></li>
+                                <li class="breadcrumb-item"><a href="javascript: void(0);">Charts</a></li>
+                                <li class="breadcrumb-item active">Radar Echart</li>
+                            </ol>
+                        </div>
+                    </div>
+
+
+                    <div class="row">
+                        <div class="col-xl-6">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h4 class="card-title mb-0">Basic Radar Chart</h4>
+                                </div>
+                                <div class="card-body">
+                                    <div id="chart-basic-radar" style="min-height: 300px"></div>
+                                </div>
+                            </div>
+                            <!-- end card -->
+                        </div>
+                        <!-- end col -->
+
+                        <div class="col-xl-6">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h4 class="card-title mb-0">Proportion of Browsers</h4>
+                                </div>
+                                <div class="card-body">
+                                    <div id="chart-radar1" style="min-height: 300px"></div>
+                                </div>
+                            </div>
+                            <!-- end card -->
+                        </div>
+                        <!-- end col -->
+
+                        <div class="col-xl-12">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h4 class="card-title mb-0">Customized Radar Chart</h4>
+                                </div>
+                                <div class="card-body">
+                                    <div id="chart-radar2" style="min-height: 300px"></div>
+                                </div>
+                            </div>
+                            <!-- end card -->
+                        </div>
+                        <!-- end col -->
+
+                        <div class="col-xl-12">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h4 class="card-title mb-0">Multiple Radar Chart</h4>
+                                </div>
+                                <div class="card-body">
+                                    <div id="chart-radar3" style="min-height: 300px"></div>
+                                </div>
+                            </div>
+                            <!-- end card -->
+                        </div>
+                        <!-- end col -->
+                    </div>
+                    <!-- end row -->
+                </div>
+                <!-- container -->
+@endsection
+
+@push('scripts')
+<!-- E Charts js -->
+        <script src="{{ asset('assets/plugins/echarts/echarts.min.js') }}"></script>
+
+        <!-- E Charts Demo js -->
+        <script src="{{ asset('assets/js/pages/chart-echart-radar.js') }}"></script>
+@endpush
